@@ -6,8 +6,11 @@ portfolios:
     portfolio_access_roles:
        - arn:aws:iam::123456789012:role/examplerole
        - arn:aws:iam::123456789012:user/exampleuser
+    # Share with an organizational unit (ou_id), or with the whole organization (org_id).
+    # Removing an entry revokes that share on the next pipeline run.
     share_to_ou:
-     - org_id: "o-exampleOrgID"
+     - ou_id: "ou-exam-ple12345"
+    #  - org_id: "o-exampleorgid"
     stack_tags:
       DataClassification: Confidential
       Organization: AWS
